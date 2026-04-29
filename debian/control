@@ -1,0 +1,20 @@
+Source: libreoffice-meta
+Section: metapackages
+Priority: optional
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.2
+Vcs-Browser: https://github.com/cccp-linux/libreoffice-meta
+Vcs-Git: https://github.com/cccp-linux/libreoffice-meta.git
+
+Package: libreoffice-meta
+Architecture: all
+Depends:
+ ${misc:Depends},
+ libreoffice-calc,
+ libreoffice-draw,
+ libreoffice-gtk3,
+ libreoffice-writer,
+Description: LibreOffice meta-package
